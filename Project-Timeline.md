@@ -12,3 +12,9 @@
 **Week 4**: 
 * Picked top 3 projects and outlined why we chose them in the Project Evaluations wiki page 
 * Presented our findings to the class and decided on Blockly as our project for the semester
+
+**Week 5**:
+* HURRICANE FLORENCE (9/11-9/17)
+
+**Week 6**:
+  
