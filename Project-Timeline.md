@@ -17,4 +17,8 @@
 * HURRICANE FLORENCE (9/11-9/17)
 
 **Week 6**:
+* Worked on myList script and finished it
+
+**Week 7**:
+* Started work on Deliverable 1
   
