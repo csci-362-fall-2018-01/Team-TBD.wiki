@@ -5,7 +5,7 @@
 * Formed teams and came up with team name
 * Created repository
 
-**Week 3 (9/3-9/9)** : 
+**Week 3 (9/3-9/9)**: 
 * Was added to a team in the CSCI 362 Fall 2018-01 Organization 
 * Began wiki
 
