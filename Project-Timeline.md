@@ -1,24 +1,26 @@
-**Week 1**: 
+**Week 1 (8/20-8/26)**: 
 * HACKATHON
 
-**Week 2**: 
+**Week 2 (8/27-9/2)**: 
 * Formed teams and came up with team name
 * Created repository
 
-**Week 3**: 
-* Was added to a team in the CSCI 362 Fall 2018-01 Organization. 
+**Week 3 (9/3-9/9)** : 
+* Was added to a team in the CSCI 362 Fall 2018-01 Organization 
 * Began wiki
 
-**Week 4**: 
+**Week 4 (9/10-9/16)**: 
 * Picked top 3 projects and outlined why we chose them in the Project Evaluations wiki page 
 * Presented our findings to the class and decided on Blockly as our project for the semester
-
-**Week 5**:
 * HURRICANE FLORENCE (9/11-9/17)
 
-**Week 6**:
-* Worked on myList script and finished it
+**Week 5 (9/17-9/23)**:
+* HURRICANE FLORENCE (9/11-9/17)
+* Started work on the myList script and finalized it
 
-**Week 7**:
+**Week 6 (9/24-9/30)**:
+* Presented the myList script on Monday (24th)
 * Started work on Deliverable 1
+* Downloaded Blockly and all dependencies, ran existing unit tests, and evaluated experience so far 
+* Documented all information collected so far in our first deliverable (Chapter 1 of Final Paper)
   
