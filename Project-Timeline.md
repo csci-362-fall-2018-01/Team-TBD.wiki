@@ -21,6 +21,9 @@
 **Week 6 (9/24-9/30)**:
 * Presented the myList script on Monday (24th)
 * Started work on Deliverable 1
-* Downloaded Blockly and all dependencies, ran existing unit tests, and evaluated experience so far 
+* Downloaded Blockly and the dependency library, ran existing unit tests, and evaluated experience so far 
 * Documented all information collected so far in our first deliverable (Chapter 1 of Final Paper)
+* Finished Deliverable 1
   
+**Week 7 (10/1-10/7)**:
+* Turned in and presented Deliverable 1 on Monday (1st)
