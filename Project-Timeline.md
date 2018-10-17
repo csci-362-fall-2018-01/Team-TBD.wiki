@@ -27,3 +27,12 @@
   
 **Week 7 (10/1-10/7)**:
 * Turned in and presented Deliverable 1 on Monday (1st)
+* Began work on Deliverable 2
+
+**Week 8 (10/8-10/14)**:
+* Finished up Deliverable 2 on Wednesday (10th)
+
+**Week 9 (10/15-10/21)**:
+* Turned in Deliverable 2 on Monday (15th)
+* Began work on Deliverable 3
+* Presented Deliverable 2 on Wednesday (17th)
