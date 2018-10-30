@@ -36,3 +36,10 @@
 * Turned in Deliverable 2 on Monday (15th)
 * Began work on Deliverable 3
 * Presented Deliverable 2 on Wednesday (17th)
+
+**Week 10 (10/22-10/28)**:
+* We started work on Deliverable 3 and began pushing what we have periodically to GitHub
+* Continued work on Deliverable 3 while also studying for our midterm
+* Took our midterm on Friday (26th)
+
+**Week 11 (10/29-11/4)**:
