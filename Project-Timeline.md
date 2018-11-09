@@ -44,4 +44,7 @@
 
 **Week 11 (10/29-11/4)**:
 * Continued working on Deliverable 3 and implementing 5 test cases
-* Met up on Tuesday (30th) for a few hours and finished the implementation of the 5 test cases, but not being able to run them from the script yet
+* Met up on Tuesday (30th) for a few hours and finished the implementation of the 5 test cases, but not being able to run them from the script yet.
+
+**Week 12 (11/5-11/11)**:
+* Was able to get the script working and the tests running on Monday (5th)
