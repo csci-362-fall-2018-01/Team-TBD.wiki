@@ -48,3 +48,16 @@
 
 **Week 12 (11/5-11/11)**:
 * Was able to get the script working and the tests running on Monday (5th)
+
+**Week 13 (11/12-11/18)**:
+* Turned in Deliverable 3 on Monday (12th)
+* Began work on Deliverable 4
+
+**Week 14 (11/18-11/24)**:
+* Turned Deliverable 4 in on Monday (19th)
+* THANKSGIVING BREAK (11/21-11/25)
+
+**Week 15 (11/25-12/2)**:
+* Continued work on the Final Report and Presentation
+* Met up on Wednesday (28th) and continued work on our Final Report and Presentation
+* Finished up our project and presented it on Friday (30th)
